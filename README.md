@@ -6,7 +6,6 @@ The web application developed herein serves solely as a demonstration to showcas
 ## Project Structure
 
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/Dataset**:
-
   Contains datasets used for training and testing the model.
   
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/DataPreprocessing/**:
