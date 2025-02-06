@@ -6,26 +6,27 @@ The web application developed herein serves solely as a demonstration to showcas
 ## Project Structure
 
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/Dataset**:
-  Contains datasets used for training and testing the model.
+
+  -- Contains datasets used for training and testing the model.
   
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/DataPreprocessing/**:
 
-  Includes Jupyter Notebooks utilized for Data Preprocessing processes.
+  -- Includes Jupyter Notebooks utilized for Data Preprocessing processes.
   (i.e., Tokenization and Features Extraction).
   
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/ModelDevelopment/**:
   
-    Includes Jupyter Notebooks utilized for model development and testing.
-    (i.e., Create Model pipeline, and Training and Testing process).
+      Includes Jupyter Notebooks utilized for model development and testing.
+      (i.e., Create Model pipeline, and Training and Testing process).
   
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/DataPreprocessing/**:
 
-    Includes Jupyter Notebooks utilized for model development and testing.
-    (i.e., Naive Bayes in form of .pickle file)
+      Includes Jupyter Notebooks utilized for model development and testing.
+      (i.e., Naive Bayes in form of .pickle file)
   
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/senti_web/**:
 
-  Houses the web application code for demonstration purposes.
+      Houses the web application code for demonstration purposes.
   
 - **requirements.txt**: Lists the necessary Python packages.
 
