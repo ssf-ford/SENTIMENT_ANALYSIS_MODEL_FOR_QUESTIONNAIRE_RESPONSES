@@ -7,12 +7,12 @@ The web application developed herein serves solely as a demonstration to showcas
 
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/Dataset**:
 
-  -- Contains datasets used for training and testing the model.
+      Contains datasets used for training and testing the model.
   
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/DataPreprocessing/**:
 
-  -- Includes Jupyter Notebooks utilized for Data Preprocessing processes.
-  (i.e., Tokenization and Features Extraction).
+      Includes Jupyter Notebooks utilized for Data Preprocessing processes.
+      (i.e., Tokenization and Features Extraction).
   
 - **SENTIMENT_ANALYSIS_MODEL_FOR_QUESTIONNAIRE_RESPONSES/ModelDevelopment/**:
   
